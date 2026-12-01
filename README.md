@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0670-maximum-swap](https://github.com/prakshaljain1611-collab/DSA/tree/main/0670-maximum-swap/) | Medium |
 | [0877-stone-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/0877-stone-game/) | Medium |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/prakshaljain1611-collab/DSA/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/prakshaljain1611-collab/DSA/tree/main/1780-check-if-number-is-a-sum-of-powers-of-three/) | Medium |
@@ -297,10 +298,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/prakshaljain1611-collab/DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0786-k-th-smallest-prime-fraction](https://github.com/prakshaljain1611-collab/DSA/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/prakshaljain1611-collab/DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/prakshaljain1611-collab/DSA/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
 ## Memoization
@@ -605,4 +608,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/prakshaljain1611-collab/DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/prakshaljain1611-collab/DSA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
