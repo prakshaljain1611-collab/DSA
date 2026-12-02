@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/prakshaljain1611-collab/DSA/tree/master/0227-basic-calculator-ii) |
 | [0357-count-numbers-with-unique-digits](https://github.com/prakshaljain1611-collab/DSA/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
 | [0412-fizz-buzz](https://github.com/prakshaljain1611-collab/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/prakshaljain1611-collab/DSA/tree/main/0509-fibonacci-number/) | Easy |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/prakshaljain1611-collab/DSA/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0117-populating-next-right-pointers-in-each-node-ii/) | Medium |
+| [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
 | [0622-design-circular-queue](https://github.com/prakshaljain1611-collab/DSA/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/prakshaljain1611-collab/DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [1670-design-front-middle-back-queue](https://github.com/prakshaljain1611-collab/DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
@@ -639,4 +641,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
 <!---LeetCode Topics End-->
