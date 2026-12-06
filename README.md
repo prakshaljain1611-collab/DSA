@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prakshaljain1611-collab/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/prakshaljain1611-collab/DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0384-shuffle-an-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/0384-shuffle-an-array/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0622-design-circular-queue](https://github.com/prakshaljain1611-collab/DSA/tree/main/0622-design-circular-queue/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/prakshaljain1611-collab/DSA/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
+| [0384-shuffle-an-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/0384-shuffle-an-array/) | Medium |
 | [0412-fizz-buzz](https://github.com/prakshaljain1611-collab/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/prakshaljain1611-collab/DSA/tree/main/0509-fibonacci-number/) | Easy |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/prakshaljain1611-collab/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prakshaljain1611-collab/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0384-shuffle-an-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/0384-shuffle-an-array/) | Medium |
 | [0622-design-circular-queue](https://github.com/prakshaljain1611-collab/DSA/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/prakshaljain1611-collab/DSA/tree/main/0641-design-circular-deque/) | Medium |
 | [0707-design-linked-list](https://github.com/prakshaljain1611-collab/DSA/tree/main/0707-design-linked-list/) | Medium |
@@ -656,6 +659,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
+| [0384-shuffle-an-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/0384-shuffle-an-array/) | Medium |
 ## Reservoir Sampling
 | Problem Name | Difficulty |
 | ------- | ------- |
