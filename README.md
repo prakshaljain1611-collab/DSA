@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prakshaljain1611-collab/DSA/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/prakshaljain1611-collab/DSA/tree/main/3324-find-the-sequence-of-strings-appeared-on-the-screen/) | Medium |
 | [3360-stone-removal-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prakshaljain1611-collab/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/prakshaljain1611-collab/DSA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/prakshaljain1611-collab/DSA/tree/main/3324-find-the-sequence-of-strings-appeared-on-the-screen/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/prakshaljain1611-collab/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/prakshaljain1611-collab/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
