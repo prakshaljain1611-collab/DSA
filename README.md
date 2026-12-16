@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/prakshaljain1611-collab/DSA/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/prakshaljain1611-collab/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/prakshaljain1611-collab/DSA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/prakshaljain1611-collab/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0357-count-numbers-with-unique-digits](https://github.com/prakshaljain1611-collab/DSA/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/prakshaljain1611-collab/DSA/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/prakshaljain1611-collab/DSA/tree/main/0382-linked-list-random-node/) | Medium |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0231-power-of-two](https://github.com/prakshaljain1611-collab/DSA/tree/main/0231-power-of-two/) | Easy |
 | [0326-power-of-three](https://github.com/prakshaljain1611-collab/DSA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/prakshaljain1611-collab/DSA/tree/main/0342-power-of-four/) | Easy |
 | [0509-fibonacci-number](https://github.com/prakshaljain1611-collab/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 ## Bit Manipulation
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/prakshaljain1611-collab/DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0231-power-of-two](https://github.com/prakshaljain1611-collab/DSA/tree/main/0231-power-of-two/) | Easy |
+| [0342-power-of-four](https://github.com/prakshaljain1611-collab/DSA/tree/main/0342-power-of-four/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/prakshaljain1611-collab/DSA/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/prakshaljain1611-collab/DSA/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/prakshaljain1611-collab/DSA/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
