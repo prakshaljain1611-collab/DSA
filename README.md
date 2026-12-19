@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/prakshaljain1611-collab/DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1670-design-front-middle-back-queue](https://github.com/prakshaljain1611-collab/DSA/tree/main/1670-design-front-middle-back-queue/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/prakshaljain1611-collab/DSA/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/prakshaljain1611-collab/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/prakshaljain1611-collab/DSA/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [1927-sum-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/1927-sum-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/prakshaljain1611-collab/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/2785-sort-vowels-in-a-string/) | Medium |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0786-k-th-smallest-prime-fraction](https://github.com/prakshaljain1611-collab/DSA/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/prakshaljain1611-collab/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
