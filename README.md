@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/prakshaljain1611-collab/DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0412-fizz-buzz](https://github.com/prakshaljain1611-collab/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [0434-number-of-segments-in-a-string](https://github.com/prakshaljain1611-collab/DSA/tree/main/0434-number-of-segments-in-a-string/) | Easy |
+| [0541-reverse-string-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
@@ -342,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prakshaljain1611-collab/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0541-reverse-string-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/prakshaljain1611-collab/DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
