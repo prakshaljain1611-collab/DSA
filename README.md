@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prakshaljain1611-collab/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/prakshaljain1611-collab/DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0278-first-bad-version](https://github.com/prakshaljain1611-collab/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/prakshaljain1611-collab/DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0786-k-th-smallest-prime-fraction](https://github.com/prakshaljain1611-collab/DSA/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
 | [1201-ugly-number-iii](https://github.com/prakshaljain1611-collab/DSA/tree/main/1201-ugly-number-iii/) | Medium |
@@ -727,4 +728,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0572-subtree-of-another-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/prakshaljain1611-collab/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
