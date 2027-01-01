@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/prakshaljain1611-collab/DSA/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2256-minimum-average-difference](https://github.com/prakshaljain1611-collab/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/prakshaljain1611-collab/DSA/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2673-make-costs-of-paths-equal-in-a-binary-tree/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/prakshaljain1611-collab/DSA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/prakshaljain1611-collab/DSA/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3046-split-the-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/3046-split-the-array/) | Easy |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/prakshaljain1611-collab/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0877-stone-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/0877-stone-game/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/prakshaljain1611-collab/DSA/tree/main/0968-binary-tree-cameras/) | Hard |
+| [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2673-make-costs-of-paths-equal-in-a-binary-tree/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/prakshaljain1611-collab/DSA/tree/main/1927-sum-game/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/prakshaljain1611-collab/DSA/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/prakshaljain1611-collab/DSA/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2673-make-costs-of-paths-equal-in-a-binary-tree/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/prakshaljain1611-collab/DSA/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/prakshaljain1611-collab/DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/prakshaljain1611-collab/DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2331-evaluate-boolean-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2331-evaluate-boolean-binary-tree/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2583-kth-largest-sum-in-a-binary-tree/) | Medium |
+| [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2673-make-costs-of-paths-equal-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -600,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2331-evaluate-boolean-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2331-evaluate-boolean-binary-tree/) | Easy |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 | [2583-kth-largest-sum-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2583-kth-largest-sum-in-a-binary-tree/) | Medium |
+| [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/prakshaljain1611-collab/DSA/tree/main/2673-make-costs-of-paths-equal-in-a-binary-tree/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
